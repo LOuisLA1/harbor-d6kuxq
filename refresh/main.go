@@ -51,8 +51,8 @@ var (
 	dir         = env("LIST_DIR", "/tmp/lists")
 	seedDir     = env("SEED_DIR", "/etc/app/seeds")
 	ctl         = env("CORE_API", "http://127.0.0.1:19090")
-	interval    = envInt("REFRESH_SECONDS", 2700)
-	maxN        = envInt("MAX_PER_COUNTRY", 3)
+	interval    = envInt("REFRESH_SECONDS", 900)
+	maxN        = envInt("MAX_PER_COUNTRY", 5)
 	country     []string
 )
 
