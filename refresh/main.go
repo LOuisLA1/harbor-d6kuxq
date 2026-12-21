@@ -319,7 +319,7 @@ func indent(s string) string {
 
 func render(c cand, name string) string {
 	var b bytes.Buffer
-	fmt.Fprintf(&b, "  - name: %s\n    type: openvpn\n    server: %s\n    port: %d\n    proto: %s\n    cipher: CHACHA20-POLY1305\n    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]\n    data-ciphers-fallback: AES-128-CBC\n    auth: SHA1\n    comp-lzo: "no"\n    handshake-timeout: 20\n    username: vpn\n    password: vpn\n", name, c.Server, c.Port, c.Proto)
+	fmt.Fprintf(&b, "  - name: %s\n    type: openvpn\n    server: %s\n    port: %d\n    proto: %s\n    cipher: CHACHA20-POLY1305\n    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]\n    data-ciphers-fallback: AES-128-CBC\n    auth: SHA1\n    comp-lzo: \"no\"\n    handshake-timeout: 20\n    username: vpn\n    password: vpn\n", name, c.Server, c.Port, c.Proto)
 	for _, t := range []string{"ca", "cert", "key"} {
 		fmt.Fprintf(&b, "    %s: |\n%s", t, indent(block(c.Cfg, t)))
 	}
