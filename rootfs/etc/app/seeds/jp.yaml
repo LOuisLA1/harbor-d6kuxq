@@ -4,14 +4,9 @@ proxies:
     server: 219.100.37.1
     port: 443
     proto: tcp
-    cipher: CHACHA20-POLY1305
-    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]
-    data-ciphers-fallback: AES-128-CBC
+    cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
     auth: SHA1
-    comp-lzo: "no"
-    handshake-timeout: 20
-    username: vpn
-    password: vpn
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -95,14 +90,9 @@ proxies:
     server: 219.100.37.15
     port: 443
     proto: tcp
-    cipher: CHACHA20-POLY1305
-    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]
-    data-ciphers-fallback: AES-128-CBC
+    cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
     auth: SHA1
-    comp-lzo: "no"
-    handshake-timeout: 20
-    username: vpn
-    password: vpn
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -186,14 +176,9 @@ proxies:
     server: 110.67.129.31
     port: 1412
     proto: tcp
-    cipher: CHACHA20-POLY1305
-    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]
-    data-ciphers-fallback: AES-128-CBC
+    cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
     auth: SHA1
-    comp-lzo: "no"
-    handshake-timeout: 20
-    username: vpn
-    password: vpn
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -277,14 +262,9 @@ proxies:
     server: 118.240.129.23
     port: 1606
     proto: tcp
-    cipher: CHACHA20-POLY1305
-    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]
-    data-ciphers-fallback: AES-128-CBC
+    cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
     auth: SHA1
-    comp-lzo: "no"
-    handshake-timeout: 20
-    username: vpn
-    password: vpn
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
