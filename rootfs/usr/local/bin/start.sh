@@ -23,10 +23,14 @@ done
 sed -e "s|__UUID__|$UUID|g" /etc/app/core.yaml > /tmp/core.yaml
 sed -e "s|__FEED_PATH__|$FEED_PATH|g" -e "s|^:8080 {|:$PORT {|" /etc/app/edge.conf > /tmp/edge.conf
 rm -f /tmp/feed/plain.txt
-for cc in $COUNTRIES; do
+for cc in JP KR US CA VN TH MX AR AE EC HU UA RU; do
   PH=$(hash "path:$cc")
   P="/$(printf '%s' "$PH" | cut -c1-4)/$(printf '%s' "$PH" | cut -c5-16)"
   sed -i "s|__PATH_${cc}__|$P|g" /tmp/core.yaml /tmp/edge.conf
+done
+for cc in $COUNTRIES; do
+  PH=$(hash "path:$cc")
+  P="/$(printf '%s' "$PH" | cut -c1-4)/$(printf '%s' "$PH" | cut -c5-16)"
   # Combined feed link for this country.
   ENC=$(printf '%s' "$P" | sed 's|/|%2F|g')
   printf 'vless://%s@%s:443?encryption=none&security=tls&sni=%s&fp=chrome&type=ws&host=%s&path=%s#%s-Home\n' \
