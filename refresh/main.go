@@ -147,7 +147,7 @@ func fetchAPI(want map[string]bool) (map[string][]cand, error) {
 		}
 		cfg := string(raw)
 		srv, port, proto := parseOvpnMeta(cfg)
-		if srv == "" || port == 0 || net.ParseIP(srv) == nil || proto != "tcp" {
+		if srv == "" || port == 0 || net.ParseIP(srv) == nil || proto != "udp" {
 			continue
 		}
 		if block(cfg, "ca") == "" || block(cfg, "cert") == "" || block(cfg, "key") == "" {
@@ -474,7 +474,7 @@ func refreshOnce() {
 				sem <- struct{}{}
 				go func(c cand) {
 					defer wg.Done()
-					ok := tcpReachable(c.Server, c.Port)
+					ok := c.Proto == "udp" || tcpReachable(c.Server, c.Port)
 					<-sem
 					if ok {
 						mu.Lock()
