@@ -4,7 +4,7 @@
 set -eu
 : "${APP_SEED:?APP_SEED env var is required}"
 PORT="${PORT:-8080}"
-HOST="${RENDER_EXTERNAL_HOSTNAME:-localhost}"
+HOST="${SPACE_HOST:-${RENDER_EXTERNAL_HOSTNAME:-localhost}}"
 COUNTRIES="JP KR US CA VN TH MX AR AE EC HU UA RU"
 
 hash() { printf '%s' "$APP_SEED:$1" | sha256sum | cut -d' ' -f1; }
@@ -34,6 +34,6 @@ for cc in $COUNTRIES; do
 done
 base64 /tmp/feed/plain.txt | tr -d '\n' > /tmp/feed/list.txt
 
-GOMEMLIMIT=280MiB /usr/local/bin/core -d /tmp -f /tmp/core.yaml &
+GOMEMLIMIT=1GiB /usr/local/bin/core -d /tmp -f /tmp/core.yaml &
 GOMEMLIMIT=48MiB /usr/local/bin/refresh &
 exec env GOMEMLIMIT=64MiB /usr/local/bin/edge run --config /tmp/edge.conf --adapter caddyfile

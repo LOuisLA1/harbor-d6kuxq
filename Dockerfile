@@ -16,6 +16,6 @@ RUN apk add --no-cache ca-certificates curl gzip tar \
 COPY rootfs/ /
 COPY --from=build-refresh /refresh /usr/local/bin/refresh
 RUN chmod +x /usr/local/bin/start.sh /usr/local/bin/core /usr/local/bin/edge /usr/local/bin/refresh
-ENV FIRST_REFRESH_DELAY=30 REFRESH_SECONDS=2700 MAX_PER_COUNTRY=3
-EXPOSE 8080
+ENV FIRST_REFRESH_DELAY=30 REFRESH_SECONDS=2700 MAX_PER_COUNTRY=3 PORT=7860
+EXPOSE 7860
 CMD ["/bin/sh", "/usr/local/bin/start.sh"]
