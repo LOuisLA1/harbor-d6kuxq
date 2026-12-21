@@ -5,7 +5,11 @@ proxies:
     port: 1597
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
+    data-ciphers-fallback: AES-128-CBC
     auth: SHA1
+    comp-lzo: "no"
+    handshake-timeout: 20
     username: vpn
     password: vpn
     ca: |
@@ -92,7 +96,11 @@ proxies:
     port: 1740
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
+    data-ciphers-fallback: AES-128-CBC
     auth: SHA1
+    comp-lzo: "no"
+    handshake-timeout: 20
     username: vpn
     password: vpn
     ca: |
@@ -179,7 +187,11 @@ proxies:
     port: 1228
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
+    data-ciphers-fallback: AES-128-CBC
     auth: SHA1
+    comp-lzo: "no"
+    handshake-timeout: 20
     username: vpn
     password: vpn
     ca: |
@@ -266,7 +278,11 @@ proxies:
     port: 995
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
+    data-ciphers-fallback: AES-128-CBC
     auth: SHA1
+    comp-lzo: "no"
+    handshake-timeout: 20
     username: vpn
     password: vpn
     ca: |

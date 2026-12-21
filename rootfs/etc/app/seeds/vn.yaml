@@ -5,7 +5,11 @@ proxies:
     port: 1242
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: [AES-128-CBC]
+    data-ciphers-fallback: AES-128-CBC
     auth: SHA1
+    comp-lzo: "no"
+    handshake-timeout: 20
     username: vpn
     password: vpn
     ca: |
