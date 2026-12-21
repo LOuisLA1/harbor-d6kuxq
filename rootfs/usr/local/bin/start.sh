@@ -5,7 +5,7 @@ set -eu
 : "${APP_SEED:?APP_SEED env var is required}"
 PORT="${PORT:-8080}"
 HOST="${SPACE_HOST:-${RENDER_EXTERNAL_HOSTNAME:-localhost}}"
-COUNTRIES="JP KR US CA VN TH MX AR AE EC HU UA RU"
+COUNTRIES="JP KR US CA VN TH MX UA RU"
 
 hash() { printf '%s' "$APP_SEED:$1" | sha256sum | cut -d' ' -f1; }
 UH=$(hash uuid)
