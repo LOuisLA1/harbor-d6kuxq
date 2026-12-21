@@ -4,8 +4,8 @@ proxies:
     server: 221.149.211.116
     port: 1597
     proto: tcp
-    cipher: AES-128-CBC
-    data-ciphers: [AES-128-CBC]
+    cipher: CHACHA20-POLY1305
+    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]
     data-ciphers-fallback: AES-128-CBC
     auth: SHA1
     comp-lzo: "no"
@@ -95,8 +95,8 @@ proxies:
     server: 125.143.150.21
     port: 1740
     proto: tcp
-    cipher: AES-128-CBC
-    data-ciphers: [AES-128-CBC]
+    cipher: CHACHA20-POLY1305
+    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]
     data-ciphers-fallback: AES-128-CBC
     auth: SHA1
     comp-lzo: "no"
@@ -186,8 +186,8 @@ proxies:
     server: 175.206.221.254
     port: 1228
     proto: tcp
-    cipher: AES-128-CBC
-    data-ciphers: [AES-128-CBC]
+    cipher: CHACHA20-POLY1305
+    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]
     data-ciphers-fallback: AES-128-CBC
     auth: SHA1
     comp-lzo: "no"
@@ -277,8 +277,8 @@ proxies:
     server: 49.166.171.79
     port: 995
     proto: tcp
-    cipher: AES-128-CBC
-    data-ciphers: [AES-128-CBC]
+    cipher: CHACHA20-POLY1305
+    data-ciphers: [CHACHA20-POLY1305, AES-256-GCM, AES-128-GCM]
     data-ciphers-fallback: AES-128-CBC
     auth: SHA1
     comp-lzo: "no"
